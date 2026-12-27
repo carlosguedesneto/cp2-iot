@@ -9,7 +9,7 @@ const char* WIFI_PASSWORD = "";
 const char* MQTT_SERVER = "f7add22f5aca4e419d7f16f464a29f35.s1.eu.hivemq.cloud";
 const int MQTT_PORT = 8883;
 const char* MQTT_USER = "carlos";
-const char* MQTT_PASSWORD = "Kaka1212$";
+const char* MQTT_PASSWORD = "SUA_SENHA_AQUI";
 
 const char* TOPIC_JSON = "fiap/maquina1/dados";
 
